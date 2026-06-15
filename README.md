@@ -1,0 +1,1 @@
+Project Work for csds621, the culmination of a masters program in data science. This project will create a comprehensive visualization and modeling website to work with minor league baseball game data, and predict player performance.
